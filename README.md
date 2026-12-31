@@ -164,6 +164,10 @@ November 2026):
 - C. Truesdell, *The Rational Mechanics of Flexible or Elastic Bodies,
   1638-1788*, in L. Euler, *Opera Omnia*, ser. 2, vol. 11, part 2, 1960
   (Euler's modulus of extension of 1727: table of contents only).
+- I. Todhunter and K. Pearson, *A History of the Theory of Elasticity and of
+  the Strength of Materials*, vol. 1, Cambridge University Press, 1886
+  (art. 121, pp. 70-72, Riccati's memoir of 1782; art. 93, p. 55, Euler's
+  memoir on the oscillations of elastic rings).
 - Daniel Bernoulli to Euler, 20 October 1742, letter XXVI in P. H. Fuss,
   *Correspondance mathématique et physique*, vol. 2, St Petersburg, 1843.
 - D. Bernoulli, "De vibrationibus et sono laminarum elasticarum",
@@ -189,8 +193,10 @@ November 2026):
   metals", pp. 289-297).
 - Wikipedia, *Codex Madrid (Leonardo)*, *Giordano Riccati*.
 
-Still to check on a primary source: Riccati's 1782 memoir (bibliographic data
-taken from Wikipedia).
+Riccati's 1782 memoir was not read directly. Its title, volume and pages agree
+with Todhunter and Pearson, art. 121 (checked on 30 December 2026). One detail
+is still open: his tests were on cylinders of steel and bronze according to
+Todhunter and Pearson, of steel and brass according to Wikipedia and MacTutor.
 
 ## License
 
